@@ -1,0 +1,52 @@
+*{
+    margin-right: 0;
+    /* font-size: 1rem; */
+}
+.followcontainer{
+    height: auto;
+    width: 80%;
+    border-radius: 2vw;
+    background-color: hsla(230, 5%, 92%, 1);  
+    margin-left: 3.5vw;
+}
+
+.Profile{
+display: flex;
+height: 12vh;
+width: 90%;
+align-items: center;
+margin:2% 5%;
+justify-content: space-around;
+}
+.Profile:hover{
+    background-color: hsla(230, 2%, 82%, 1);
+}
+.profile-folloebtn{
+    justify-content: flex-end;
+
+}
+
+.profileimg{
+    display: flex;
+    border: 1px solid hsla(230, 5%, 92%, 1);
+    /* border-width: 0.3vw; */
+    border-radius: 50%;
+    height: 8vh;
+    margin-left: .25vw;
+    align-items: normal;
+}
+.name{
+    display: flex;
+    flex-direction: column;
+    margin: 0 ;
+    font-size: 1rem;
+    font-weight: bolder;
+}
+.followbtn{
+    border-radius: 40%;
+    background-color: rgb(19, 18, 18);
+    color: white;
+    width: 60px;
+    height: 4vh;
+    
+}
